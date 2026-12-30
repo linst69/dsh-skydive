@@ -20,10 +20,12 @@
 
 ### 通过 DSH 插件管理器安装
 
-在 dsh-market 中请核对来源为 **linst69/dsh-skydive**。若目录中暂时搜不到，可直接指定相同的 [v1.0.0 预编译包](https://github.com/linst69/dsh-skydive/releases/download/v1.0.0/dsh-skydive-1.0.0.tgz)。以下命令适用于本机已初始化的 desktop 配置。
+**桌面版**的插件配置由应用管理。请在 dsh-market 中核对来源为 **linst69/dsh-skydive**。若尚未收录或暂时搜不到，请按上方「快速开始」使用 Windows ZIP 安装包。[查看收录进度](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/28179)。
+
+**本机 Web 版**可以通过以下命令安装市场条目使用的 [v1.0.0 预编译包](https://github.com/linst69/dsh-skydive/releases/download/v1.0.0/dsh-skydive-1.0.0.tgz)。这条命令仅修改 `web` 配置。
 
 ```powershell
-dsh plugin --profile desktop add https://github.com/linst69/dsh-skydive/releases/download/v1.0.0/dsh-skydive-1.0.0.tgz
+dsh plugin --profile web add https://github.com/linst69/dsh-skydive/releases/download/v1.0.0/dsh-skydive-1.0.0.tgz
 ```
 
 请勿省略完整地址，npm 上的同名包属于其他项目。如果已经安装了其他同名插件，请先核对来源，避免覆盖。通过市场或 DSH 命令安装后，使用 DSH 的插件管理器卸载。若要从 ZIP 安装方式切换过来，请先使用原 ZIP 内的 `uninstall.cmd` 卸载旧版。
