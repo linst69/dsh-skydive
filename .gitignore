@@ -1,0 +1,14 @@
+/bin/
+/dist/
+node_modules/
+*.zip
+*.tgz
+*.log
+*.pdb
+.env
+.env.*
+.dsh/
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
